@@ -1,0 +1,9 @@
+.cart_btn {
+    background-color: rgb(213, 213, 67) !important;
+    margin-right: 10px;
+}
+
+.cart_icon {
+    border-radius: 5px;
+    /* background-color: rgb(207, 207, 51); */
+}

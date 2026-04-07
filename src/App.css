@@ -1,0 +1,65 @@
+.navbar {
+    cursor: pointer;
+}
+
+section {
+    padding: 1px;
+}
+
+ul {
+    list-style: none;
+    padding: 0px !important;
+}
+
+li {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+}
+
+.menu {
+    background-color: rgb(209, 174, 174);
+}
+
+.menu-data {
+    text-decoration: none;
+    color: rgb(49, 48, 48);
+    padding-bottom: 5px;
+}
+
+.menu-data:hover{
+    color: aquamarine;
+    border-bottom: 3px solid aquamarine;
+    
+}
+.menu-data:active{
+    border-bottom: 3px solid aquamarine;
+}
+
+
+.btn:hover {
+    cursor: pointer;
+    color: rgb(70, 146, 197);
+}
+
+#continueBtn {
+    cursor: pointer
+}
+
+.cards:hover {
+
+    cursor: pointer;
+}
+
+
+/* location update modal css */
+.location_box{
+    border: 1px solid rgb(225, 147, 2) !important;
+}
+.add_addrs{
+    text-decoration: none !important;
+}
+
+.apply_Btn{
+    border-radius: 20px !important;
+}
+

@@ -1,0 +1,21 @@
+.container_area {
+    margin: 20px 50px;
+
+}
+
+.order_search_box {
+    height: 40px;
+    width: 800px !important;
+    margin-left: 5%;
+
+}
+
+.order_btn {
+    height: 40px;
+    width: 200px;
+    border-radius: 20px !important;
+    background-color: rgb(60, 60, 60) !important;
+
+    text-align: center;
+    font-weight: 300;
+}
